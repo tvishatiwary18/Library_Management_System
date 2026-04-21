@@ -1,0 +1,54 @@
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+}
+
+.book-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.badge-available {
+  background-color: #198754;
+}
+
+.badge-unavailable {
+  background-color: #dc3545;
+}
+
+.stat-card {
+  border-radius: 12px;
+  border: none;
+  color: white;
+}
+
+.page-hero {
+  background: linear-gradient(135deg, #1a3c5e 0%, #2d6a9f 100%);
+  color: white;
+  padding: 3rem 0;
+  margin-bottom: 2rem;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #1a3c5e;
+  margin-bottom: 1.5rem;
+}
+
+.table th {
+  background-color: #1a3c5e;
+  color: white;
+}
